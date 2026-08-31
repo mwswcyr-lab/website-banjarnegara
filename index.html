@@ -1,0 +1,2532 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Website Informasi Kabupaten Banjarnegara">
+
+    <title>Banjarnegara | The Heart of Central Java</title>
+
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            color: #eeeeee;
+
+            line-height: 1.7;
+
+            background:
+
+                radial-gradient(
+                    circle at top right,
+                    rgba(130, 130, 130, 0.20),
+                    transparent 35%
+                ),
+
+                linear-gradient(
+                    135deg,
+                    #070809,
+                    #15171b,
+                    #292c31
+                );
+
+        }
+
+
+        /* =====================================================
+           NAVBAR
+        ===================================================== */
+
+        nav {
+
+            position: fixed;
+
+            top: 0;
+            left: 0;
+
+            width: 100%;
+
+            z-index: 1000;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            padding: 18px 7%;
+
+            background:
+                rgba(7, 8, 10, 0.90);
+
+            backdrop-filter:
+                blur(15px);
+
+            border-bottom:
+                1px solid rgba(255,255,255,0.08);
+
+            transition: 0.3s;
+
+        }
+
+
+        .logo {
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+            letter-spacing: 1px;
+
+            color: white;
+
+        }
+
+
+        .logo span {
+
+            color: #d4af37;
+
+        }
+
+
+        .nav-menu {
+
+            display: flex;
+
+            gap: 28px;
+
+            list-style: none;
+
+        }
+
+
+        .nav-menu a {
+
+            text-decoration: none;
+
+            color: #cccccc;
+
+            font-size: 14px;
+
+            transition: 0.3s;
+
+        }
+
+
+        .nav-menu a:hover {
+
+            color: #d4af37;
+
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            min-height: 100vh;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            padding: 120px 20px 80px;
+
+            position: relative;
+
+            overflow: hidden;
+
+            background:
+
+                linear-gradient(
+                    rgba(4, 5, 7, 0.72),
+                    rgba(4, 5, 7, 0.94)
+                ),
+
+                radial-gradient(
+                    circle at center,
+                    #5a6068,
+                    #101216 65%
+                );
+
+        }
+
+
+        .hero::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 550px;
+            height: 550px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(212,175,55,0.08);
+
+            filter: blur(90px);
+
+            animation:
+                floating 7s ease-in-out infinite;
+
+        }
+
+
+        @keyframes floating {
+
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-25px);
+            }
+
+        }
+
+
+        .hero-content {
+
+            position: relative;
+
+            max-width: 900px;
+
+        }
+
+
+        .badge {
+
+            display: inline-block;
+
+            padding:
+                7px 20px;
+
+            border:
+                1px solid rgba(212,175,55,0.6);
+
+            border-radius: 50px;
+
+            color: #d4af37;
+
+            font-size: 13px;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 22px;
+
+        }
+
+
+        .hero h1 {
+
+            font-size:
+                clamp(50px, 9vw, 95px);
+
+            line-height: 1;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        .hero h1 span {
+
+            color: #d4af37;
+
+        }
+
+
+        .hero p {
+
+            max-width: 720px;
+
+            margin: auto;
+
+            color: #c2c5c9;
+
+            font-size: 18px;
+
+        }
+
+
+        .hero-buttons {
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 15px;
+
+            margin-top: 35px;
+
+        }
+
+
+        .btn {
+
+            display: inline-block;
+
+            padding:
+                13px 25px;
+
+            border-radius: 8px;
+
+            text-decoration: none;
+
+            transition: 0.3s;
+
+        }
+
+
+        .btn-primary {
+
+            background: #d4af37;
+
+            color: #111;
+
+            font-weight: bold;
+
+        }
+
+
+        .btn-primary:hover {
+
+            transform:
+                translateY(-4px);
+
+            box-shadow:
+                0 12px 30px
+                rgba(212,175,55,0.25);
+
+        }
+
+
+        .btn-outline {
+
+            color: white;
+
+            border:
+                1px solid #555;
+
+        }
+
+
+        .btn-outline:hover {
+
+            color: #d4af37;
+
+            border-color:
+                #d4af37;
+
+        }
+
+
+        /* =====================================================
+           SECTION
+        ===================================================== */
+
+        section {
+
+            padding:
+                100px 7%;
+
+        }
+
+
+        .section-title {
+
+            max-width: 750px;
+
+            text-align: center;
+
+            margin:
+                0 auto 55px;
+
+        }
+
+
+        .section-title small {
+
+            color: #d4af37;
+
+            text-transform:
+                uppercase;
+
+            letter-spacing:
+                3px;
+
+        }
+
+
+        .section-title h2 {
+
+            font-size: 40px;
+
+            margin-top: 8px;
+
+        }
+
+
+        .section-title p {
+
+            color: #999;
+
+            margin-top: 10px;
+
+        }
+
+
+        /* =====================================================
+           TENTANG
+        ===================================================== */
+
+        .about {
+
+            background:
+                #111419;
+
+        }
+
+
+        .about-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 50px;
+
+            align-items: center;
+
+        }
+
+
+        .about-text h3 {
+
+            font-size: 30px;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .about-text p {
+
+            color: #aaa;
+
+            margin-bottom: 15px;
+
+        }
+
+
+        .info-box {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 18px;
+
+        }
+
+
+        .info-card {
+
+            background:
+                #1c2026;
+
+            border:
+                1px solid #30343a;
+
+            padding: 25px;
+
+            border-radius: 16px;
+
+            transition: 0.3s;
+
+        }
+
+
+        .info-card:hover {
+
+            transform:
+                translateY(-7px);
+
+            border-color:
+                #d4af37;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,0.25);
+
+        }
+
+
+        .info-card strong {
+
+            display: block;
+
+            color:
+                #d4af37;
+
+            font-size: 23px;
+
+            margin-bottom: 3px;
+
+        }
+
+
+        .info-card span {
+
+            color: #999;
+
+            font-size: 14px;
+
+        }
+
+
+        /* =====================================================
+           SEJARAH
+        ===================================================== */
+
+        .history {
+
+            background:
+                #0b0e12;
+
+        }
+
+
+        .timeline {
+
+            max-width: 900px;
+
+            margin: auto;
+
+            border-left:
+                2px solid #d4af37;
+
+            padding-left: 35px;
+
+        }
+
+
+        .timeline-item {
+
+            position: relative;
+
+            margin-bottom: 45px;
+
+        }
+
+
+        .timeline-item::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 13px;
+            height: 13px;
+
+            border-radius: 50%;
+
+            background:
+                #d4af37;
+
+            left: -43px;
+
+            top: 7px;
+
+            box-shadow:
+                0 0 0 6px
+                rgba(212,175,55,0.12);
+
+        }
+
+
+        .timeline-year {
+
+            color:
+                #d4af37;
+
+            font-weight:
+                bold;
+
+            margin-bottom: 5px;
+
+        }
+
+
+        .timeline-item h3 {
+
+            margin-bottom: 6px;
+
+        }
+
+
+        .timeline-item p {
+
+            color: #999;
+
+        }
+
+
+        /* =====================================================
+           CARD
+        ===================================================== */
+
+        .cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(230px, 1fr)
+                );
+
+            gap: 22px;
+
+        }
+
+
+        .card {
+
+            background:
+
+                linear-gradient(
+                    145deg,
+                    #1d2127,
+                    #111419
+                );
+
+            border:
+                1px solid #30343a;
+
+            border-radius:
+                18px;
+
+            padding:
+                28px;
+
+            transition:
+                0.35s;
+
+            position:
+                relative;
+
+            overflow:
+                hidden;
+
+        }
+
+
+        .card::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 120px;
+            height: 120px;
+
+            right: -50px;
+            top: -50px;
+
+            background:
+                rgba(212,175,55,0.08);
+
+            border-radius: 50%;
+
+        }
+
+
+        .card:hover {
+
+            transform:
+                translateY(-8px);
+
+            border-color:
+                rgba(212,175,55,0.7);
+
+            box-shadow:
+                0 15px 35px
+                rgba(0,0,0,0.35);
+
+        }
+
+
+        .card-icon {
+
+            font-size: 42px;
+
+            margin-bottom:
+                15px;
+
+        }
+
+
+        .card h3 {
+
+            margin-bottom:
+                10px;
+
+        }
+
+
+        .card p {
+
+            color:
+                #999;
+
+            font-size:
+                14px;
+
+        }
+
+
+        /* =====================================================
+           KULINER
+        ===================================================== */
+
+        .culinary {
+
+            background:
+                #15181d;
+
+        }
+
+
+        .sub-title {
+
+            color:
+                #d4af37;
+
+            font-size:
+                25px;
+
+            margin:
+                35px 0 20px;
+
+        }
+
+
+        /* =====================================================
+           WISATA
+        ===================================================== */
+
+        .tourism {
+
+            background:
+                #0b0e12;
+
+        }
+
+
+        .tourism-menu {
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 10px;
+
+            margin-bottom: 35px;
+
+        }
+
+
+        .filter-btn {
+
+            padding:
+                10px 18px;
+
+            background:
+                #1c2025;
+
+            border:
+                1px solid #363b42;
+
+            color:
+                #aaa;
+
+            border-radius:
+                50px;
+
+            cursor:
+                pointer;
+
+            transition:
+                0.3s;
+
+        }
+
+
+        .filter-btn:hover,
+        .filter-btn.active {
+
+            background:
+                #d4af37;
+
+            border-color:
+                #d4af37;
+
+            color:
+                #111;
+
+        }
+
+
+        /* =====================================================
+           KARTU WISATA
+        ===================================================== */
+
+        .tour-card {
+
+            display:
+                flex;
+
+            flex-direction:
+                column;
+
+            text-decoration:
+                none;
+
+            color:
+                #eeeeee;
+
+            cursor:
+                pointer;
+
+        }
+
+
+        .tour-icon {
+
+            font-size:
+                48px;
+
+            margin-bottom:
+                10px;
+
+        }
+
+
+        .tour-category {
+
+            color:
+                #d4af37;
+
+            font-size:
+                12px;
+
+            text-transform:
+                uppercase;
+
+            letter-spacing:
+                1px;
+
+            margin-bottom:
+                8px;
+
+        }
+
+
+        .location {
+
+            color:
+                #ddd !important;
+
+            font-size:
+                14px !important;
+
+            margin-bottom:
+                8px;
+
+        }
+
+
+        .map-button {
+
+            display:
+                inline-block;
+
+            margin-top:
+                20px;
+
+            padding:
+                9px 14px;
+
+            border-radius:
+                7px;
+
+            background:
+                rgba(212,175,55,0.10);
+
+            border:
+                1px solid
+                rgba(212,175,55,0.35);
+
+            color:
+                #d4af37;
+
+            font-size:
+                13px;
+
+            font-weight:
+                bold;
+
+            transition:
+                0.3s;
+
+        }
+
+
+        .tour-card:hover
+        .map-button {
+
+            background:
+                #d4af37;
+
+            color:
+                #111;
+
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            background:
+                #07090b;
+
+            text-align:
+                center;
+
+            padding:
+                60px 7% 25px;
+
+            border-top:
+                1px solid #24282d;
+
+        }
+
+
+        footer h2 {
+
+            color:
+                #d4af37;
+
+            margin-bottom:
+                10px;
+
+        }
+
+
+        footer p {
+
+            color:
+                #777;
+
+        }
+
+
+        .copyright {
+
+            margin-top:
+                30px;
+
+            padding-top:
+                20px;
+
+            border-top:
+                1px solid #202328;
+
+            color:
+                #555;
+
+            font-size:
+                13px;
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE TABLET
+        ===================================================== */
+
+        @media (max-width: 800px) {
+
+            nav {
+
+                padding:
+                    15px 5%;
+
+            }
+
+
+            .nav-menu {
+
+                gap:
+                    13px;
+
+            }
+
+
+            .nav-menu a {
+
+                font-size:
+                    12px;
+
+            }
+
+
+            .about-grid {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            section {
+
+                padding:
+                    75px 5%;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           RESPONSIVE HP
+        ===================================================== */
+
+        @media (max-width: 550px) {
+
+            .logo {
+
+                font-size:
+                    18px;
+
+            }
+
+
+            .nav-menu {
+
+                display:
+                    none;
+
+            }
+
+
+            .hero h1 {
+
+                font-size:
+                    50px;
+
+            }
+
+
+            .hero p {
+
+                font-size:
+                    15px;
+
+            }
+
+
+            .info-box {
+
+                grid-template-columns:
+                    1fr;
+
+            }
+
+
+            .section-title h2 {
+
+                font-size:
+                    30px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<nav id="navbar">
+
+    <div class="logo">
+
+        BANJAR<span>NEGARA</span>
+
+    </div>
+
+
+    <ul class="nav-menu">
+
+        <li>
+            <a href="#home">
+                Beranda
+            </a>
+        </li>
+
+        <li>
+            <a href="#tentang">
+                Tentang
+            </a>
+        </li>
+
+        <li>
+            <a href="#sejarah">
+                Sejarah
+            </a>
+        </li>
+
+        <li>
+            <a href="#kuliner">
+                Kuliner
+            </a>
+        </li>
+
+        <li>
+            <a href="#wisata">
+                Wisata
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section
+    class="hero"
+    id="home"
+>
+
+    <div class="hero-content">
+
+        <span class="badge">
+            THE HEART OF CENTRAL JAVA
+        </span>
+
+
+        <h1>
+
+            BANJAR<span>NEGARA</span>
+
+        </h1>
+
+
+        <p>
+
+            Mengenal lebih dekat sejarah, budaya,
+            makanan khas, minuman khas, dan
+            keindahan tempat wisata Kabupaten
+            Banjarnegara, Jawa Tengah.
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a
+                href="#wisata"
+                class="btn btn-primary"
+            >
+                🏔️ Jelajahi Wisata
+            </a>
+
+
+            <a
+                href="#sejarah"
+                class="btn btn-outline"
+            >
+                📖 Pelajari Sejarah
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     TENTANG
+===================================================== -->
+
+<section
+    class="about"
+    id="tentang"
+>
+
+    <div class="section-title">
+
+        <small>
+            Tentang Daerah
+        </small>
+
+
+        <h2>
+            Mengenal Banjarnegara
+        </h2>
+
+
+        <p>
+
+            Banjarnegara adalah salah satu
+            kabupaten di Provinsi Jawa Tengah
+            yang memiliki kekayaan alam,
+            budaya, sejarah, dan kuliner.
+
+        </p>
+
+    </div>
+
+
+    <div class="about-grid">
+
+
+        <div class="about-text">
+
+            <h3>
+                Pesona Banjarnegara
+            </h3>
+
+
+            <p>
+
+                Kabupaten Banjarnegara memiliki
+                berbagai potensi wisata mulai dari
+                pegunungan, air terjun, sungai,
+                wisata sejarah, hingga wisata
+                keluarga.
+
+            </p>
+
+
+            <p>
+
+                Salah satu kawasan yang paling
+                terkenal adalah Dataran Tinggi
+                Dieng yang memiliki panorama alam
+                dan berbagai peninggalan sejarah.
+
+            </p>
+
+
+            <p>
+
+                Selain keindahan alam, Banjarnegara
+                juga mempunyai berbagai kuliner
+                khas seperti Soto Krandegan,
+                Mendoan, Carica, dan Dawet Ayu.
+
+            </p>
+
+        </div>
+
+
+        <div class="info-box">
+
+
+            <!-- AWAL BERDIRI -->
+
+            <div class="info-card">
+
+                <strong>
+                    1571
+                </strong>
+
+                <span>
+                    Awal Berdiri Banjarnegara
+                </span>
+
+            </div>
+
+
+            <!-- HARI JADI -->
+
+            <div class="info-card">
+
+                <strong>
+                    26 Februari
+                </strong>
+
+                <span>
+                    Hari Jadi Banjarnegara
+                </span>
+
+            </div>
+
+
+            <!-- DIENG -->
+
+            <div class="info-card">
+
+                <strong>
+                    Dieng
+                </strong>
+
+                <span>
+                    Destinasi Ikonik
+                </span>
+
+            </div>
+
+
+            <!-- DAWET -->
+
+            <div class="info-card">
+
+                <strong>
+                    Dawet Ayu
+                </strong>
+
+                <span>
+                    Minuman Khas
+                </span>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SEJARAH
+===================================================== -->
+
+<section
+    class="history"
+    id="sejarah"
+>
+
+    <div class="section-title">
+
+        <small>
+            Jejak Masa Lalu
+        </small>
+
+
+        <h2>
+            Sejarah Banjarnegara
+        </h2>
+
+
+        <p>
+
+            Mengenal perjalanan sejarah
+            Kabupaten Banjarnegara.
+
+        </p>
+
+    </div>
+
+
+    <div class="timeline">
+
+
+        <!-- 1571 -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+
+                26 Februari 1571
+
+            </div>
+
+
+            <h3>
+
+                Awal Berdiri Banjarnegara
+
+            </h3>
+
+
+            <p>
+
+                Berdasarkan Peraturan Daerah
+                Kabupaten Banjarnegara Nomor
+                6 Tahun 2019, tanggal
+                26 Februari 1571 ditetapkan
+                sebagai Hari Jadi Kabupaten
+                Banjarnegara.
+
+            </p>
+
+        </div>
+
+
+        <!-- BANJAR PETAMBAKAN -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+
+                Banjar Petambakan
+
+            </div>
+
+
+            <h3>
+
+                Perkembangan Wilayah
+
+            </h3>
+
+
+            <p>
+
+                Dalam sejarah lokal Banjarnegara,
+                wilayah Banjar Petambakan menjadi
+                salah satu bagian penting dalam
+                perkembangan pemerintahan daerah.
+
+            </p>
+
+        </div>
+
+
+        <!-- 1831 -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+
+                1831
+
+            </div>
+
+
+            <h3>
+
+                K.R.T. Dipayudha IV
+
+            </h3>
+
+
+            <p>
+
+                Pada tahun 1831, K.R.T.
+                Dipayudha IV menjadi salah satu
+                tokoh penting dalam perkembangan
+                pemerintahan Banjar.
+
+            </p>
+
+        </div>
+
+
+        <!-- PERPINDAHAN -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+
+                Perpindahan Pusat Pemerintahan
+
+            </div>
+
+
+            <h3>
+
+                Perkembangan Banjarnegara
+
+            </h3>
+
+
+            <p>
+
+                Pusat pemerintahan kemudian
+                mengalami perpindahan ke wilayah
+                sebelah selatan Sungai Serayu
+                sebagai bagian dari perkembangan
+                Banjarnegara.
+
+            </p>
+
+        </div>
+
+
+        <!-- MASA KINI -->
+
+        <div class="timeline-item">
+
+            <div class="timeline-year">
+
+                Masa Kini
+
+            </div>
+
+
+            <h3>
+
+                Banjarnegara Modern
+
+            </h3>
+
+
+            <p>
+
+                Saat ini Banjarnegara terus
+                mengembangkan sektor pariwisata,
+                pertanian, UMKM, kebudayaan,
+                dan ekonomi kreatif.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     KULINER
+===================================================== -->
+
+<section
+    class="culinary"
+    id="kuliner"
+>
+
+    <div class="section-title">
+
+        <small>
+            Cita Rasa Daerah
+        </small>
+
+
+        <h2>
+            Kuliner Banjarnegara
+        </h2>
+
+
+        <p>
+
+            Kenali makanan dan minuman khas
+            yang menjadi bagian dari identitas
+            kuliner Banjarnegara.
+
+        </p>
+
+    </div>
+
+
+    <!-- MAKANAN -->
+
+    <h3 class="sub-title">
+
+        🍽️ Makanan Khas
+
+    </h3>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🍲
+            </div>
+
+            <h3>
+                Soto Krandegan
+            </h3>
+
+            <p>
+
+                Soto khas Banjarnegara yang
+                memiliki cita rasa khas dan
+                menjadi salah satu kuliner
+                yang dikenal dari daerah ini.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🥢
+            </div>
+
+            <h3>
+                Mendoan
+            </h3>
+
+            <p>
+
+                Olahan tempe yang dibalut
+                tepung berbumbu dan digoreng
+                dengan tekstur khas.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🍮
+            </div>
+
+            <h3>
+                Jenang Salak
+            </h3>
+
+            <p>
+
+                Makanan olahan tradisional
+                yang menggunakan salak sebagai
+                salah satu bahan khas.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🥞
+            </div>
+
+            <h3>
+                Apem Madukara
+            </h3>
+
+            <p>
+
+                Makanan tradisional dari
+                daerah Madukara yang memiliki
+                cita rasa khas.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🥔
+            </div>
+
+            <h3>
+                Keripik Kentang Dieng
+            </h3>
+
+            <p>
+
+                Olahan kentang dari kawasan
+                Dieng yang cocok dijadikan
+                oleh-oleh.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🍈
+            </div>
+
+            <h3>
+                Carica
+            </h3>
+
+            <p>
+
+                Buah khas kawasan Dieng yang
+                banyak diolah menjadi berbagai
+                produk makanan dan oleh-oleh.
+
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <!-- MINUMAN -->
+
+    <h3 class="sub-title">
+
+        🥤 Minuman Khas
+
+    </h3>
+
+
+    <div class="cards">
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🥤
+            </div>
+
+            <h3>
+                Dawet Ayu
+            </h3>
+
+            <p>
+
+                Minuman khas Banjarnegara
+                yang terkenal dengan perpaduan
+                dawet, santan, dan gula aren.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                ☕
+            </div>
+
+            <h3>
+                Purwaceng
+            </h3>
+
+            <p>
+
+                Minuman tradisional berbahan
+                tanaman purwaceng yang dikenal
+                dari kawasan pegunungan Dieng.
+
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <div class="card-icon">
+                🫖
+            </div>
+
+            <h3>
+                Wedang Jahe
+            </h3>
+
+            <p>
+
+                Minuman hangat berbahan jahe
+                yang cocok dinikmati ketika
+                berada di kawasan pegunungan.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     WISATA
+===================================================== -->
+
+<section
+    class="tourism"
+    id="wisata"
+>
+
+    <div class="section-title">
+
+        <small>
+            Explore Banjarnegara
+        </small>
+
+
+        <h2>
+            Tempat Wisata
+        </h2>
+
+
+        <p>
+
+            Pilih kategori wisata kemudian
+            klik kartu wisata untuk langsung
+            membuka lokasi di Google Maps.
+
+        </p>
+
+    </div>
+
+
+    <!-- MENU KATEGORI -->
+
+    <div class="tourism-menu">
+
+
+        <button
+            class="filter-btn active"
+            onclick="filterWisata('semua', this)"
+        >
+
+            Semua
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            onclick="filterWisata('alam', this)"
+        >
+
+            🌿 Alam
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            onclick="filterWisata('sejarah', this)"
+        >
+
+            🏛️ Sejarah
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            onclick="filterWisata('air', this)"
+        >
+
+            💧 Air
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            onclick="filterWisata('keluarga', this)"
+        >
+
+            👨‍👩‍👧 Keluarga
+
+        </button>
+
+
+        <button
+            class="filter-btn"
+            onclick="filterWisata('petualangan', this)"
+        >
+
+            🚣 Petualangan
+
+        </button>
+
+    </div>
+
+
+    <!-- ==========================================
+         DAFTAR WISATA
+    ========================================== -->
+
+    <div class="cards">
+
+
+        <!-- DIENG -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Dataran+Tinggi+Dieng+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="alam"
+        >
+
+            <div class="tour-icon">
+                🏔️
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Alam
+            </span>
+
+
+            <h3>
+                Dataran Tinggi Dieng
+            </h3>
+
+
+            <p class="location">
+                📍 Kecamatan Batur
+            </p>
+
+
+            <p>
+
+                Kawasan pegunungan yang terkenal
+                dengan udara sejuk, panorama alam,
+                telaga, kawah, candi, dan budaya
+                masyarakatnya.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- CANDI ARJUNA -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Candi+Arjuna+Dieng+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="sejarah"
+        >
+
+            <div class="tour-icon">
+                🏛️
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Sejarah
+            </span>
+
+
+            <h3>
+                Kompleks Candi Arjuna
+            </h3>
+
+
+            <p class="location">
+                📍 Dieng Kulon, Kecamatan Batur
+            </p>
+
+
+            <p>
+
+                Kompleks candi Hindu kuno yang
+                berada di kawasan Dataran Tinggi
+                Dieng dan menjadi salah satu
+                peninggalan sejarah terkenal.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- KAWAH SIKIDANG -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Kawah+Sikidang+Dieng+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="alam"
+        >
+
+            <div class="tour-icon">
+                🌋
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Alam
+            </span>
+
+
+            <h3>
+                Kawah Sikidang
+            </h3>
+
+
+            <p class="location">
+                📍 Kawasan Dieng, Kecamatan Batur
+            </p>
+
+
+            <p>
+
+                Kawasan kawah vulkanik yang
+                menjadi salah satu destinasi
+                populer di Dataran Tinggi Dieng.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- CURUG PITU -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Curug+Pitu+Kemiri+Sigaluh+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="air"
+        >
+
+            <div class="tour-icon">
+                💧
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Air
+            </span>
+
+
+            <h3>
+                Curug Pitu
+            </h3>
+
+
+            <p class="location">
+                📍 Desa Kemiri, Kecamatan Sigaluh
+            </p>
+
+
+            <p>
+
+                Air terjun bertingkat yang memiliki
+                tujuh tingkatan dengan suasana alam
+                yang masih asri.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- SERULINGMAS -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Serulingmas+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="keluarga"
+        >
+
+            <div class="tour-icon">
+                🦁
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Keluarga
+            </span>
+
+
+            <h3>
+                Serulingmas
+            </h3>
+
+
+            <p class="location">
+                📍 Kecamatan Banjarnegara
+            </p>
+
+
+            <p>
+
+                Destinasi wisata keluarga dan
+                konservasi satwa yang dapat
+                menjadi pilihan wisata edukasi.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- CURUG SIKOPEL -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Curug+Sikopel+Pagentan+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="alam"
+        >
+
+            <div class="tour-icon">
+                🌊
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Alam
+            </span>
+
+
+            <h3>
+                Curug Sikopel
+            </h3>
+
+
+            <p class="location">
+                📍 Kecamatan Pagentan
+            </p>
+
+
+            <p>
+
+                Air terjun dengan suasana alam
+                pegunungan yang menawarkan
+                kesejukan dan panorama alami.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- CURUG SINOM -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Curug+Sinom+Indah+Kalibening+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="air"
+        >
+
+            <div class="tour-icon">
+                🌿
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Air
+            </span>
+
+
+            <h3>
+                Curug Sinom Indah
+            </h3>
+
+
+            <p class="location">
+                📍 Kecamatan Kalibening
+            </p>
+
+
+            <p>
+
+                Destinasi air terjun dengan suasana
+                alami dan panorama kawasan
+                pegunungan Banjarnegara.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- ARUNG JERAM -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Arung+Jeram+Sungai+Serayu+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="petualangan"
+        >
+
+            <div class="tour-icon">
+                🚣
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Petualangan
+            </span>
+
+
+            <h3>
+                Arung Jeram Sungai Serayu
+            </h3>
+
+
+            <p class="location">
+                📍 Sungai Serayu, Banjarnegara
+            </p>
+
+
+            <p>
+
+                Wisata petualangan menyusuri
+                Sungai Serayu dengan aktivitas
+                arung jeram dan pemandangan alam.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- MUSEUM KAILASA -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Museum+Kailasa+Dieng+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="sejarah"
+        >
+
+            <div class="tour-icon">
+                🏺
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Sejarah
+            </span>
+
+
+            <h3>
+                Museum Kailasa
+            </h3>
+
+
+            <p class="location">
+                📍 Kawasan Dieng, Banjarnegara
+            </p>
+
+
+            <p>
+
+                Museum yang memberikan informasi
+                mengenai sejarah, kebudayaan,
+                dan peninggalan kawasan Dieng.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+
+        <!-- AIR PANAS -->
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=Air+Panas+Pingit+Banjarnegara"
+            target="_blank"
+            class="card tour-card"
+            data-category="air"
+        >
+
+            <div class="tour-icon">
+                ♨️
+            </div>
+
+
+            <span class="tour-category">
+                Wisata Relaksasi
+            </span>
+
+
+            <h3>
+                Air Panas Pingit
+            </h3>
+
+
+            <p class="location">
+                📍 Banjarnegara
+            </p>
+
+
+            <p>
+
+                Destinasi pemandian air panas
+                yang dapat digunakan untuk
+                menikmati suasana santai.
+
+            </p>
+
+
+            <span class="map-button">
+                📍 Buka di Google Maps →
+            </span>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <h2>
+        BANJARNEGARA
+    </h2>
+
+
+    <p>
+        The Heart of Central Java
+    </p>
+
+
+    <div class="copyright">
+
+        © 2026 Website Informasi Banjarnegara.
+
+        <br>
+
+        Dibuat sebagai media informasi
+        dan pembelajaran.
+
+    </div>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+
+/* =====================================================
+   FILTER WISATA
+===================================================== */
+
+function filterWisata(category, button) {
+
+
+    // Mengambil semua tombol kategori
+
+    const buttons =
+        document.querySelectorAll(
+            ".filter-btn"
+        );
+
+
+    // Mengambil semua kartu wisata
+
+    const cards =
+        document.querySelectorAll(
+            ".tour-card"
+        );
+
+
+    // Menghapus status aktif
+    // dari seluruh tombol
+
+    buttons.forEach(function(btn) {
+
+        btn.classList.remove(
+            "active"
+        );
+
+    });
+
+
+    // Memberikan status aktif
+    // kepada tombol yang diklik
+
+    button.classList.add(
+        "active"
+    );
+
+
+    // Melakukan filter wisata
+
+    cards.forEach(function(card) {
+
+
+        const cardCategory =
+            card.getAttribute(
+                "data-category"
+            );
+
+
+        if (
+
+            category === "semua"
+
+            ||
+
+            cardCategory === category
+
+        ) {
+
+            card.style.display =
+                "flex";
+
+        }
+
+        else {
+
+            card.style.display =
+                "none";
+
+        }
+
+    });
+
+}
+
+
+/* =====================================================
+   NAVBAR SAAT SCROLL
+===================================================== */
+
+window.addEventListener(
+    "scroll",
+    function() {
+
+
+        const navbar =
+            document.getElementById(
+                "navbar"
+            );
+
+
+        if (
+            window.scrollY > 50
+        ) {
+
+            navbar.style.background =
+                "rgba(5,7,9,0.97)";
+
+            navbar.style.boxShadow =
+                "0 5px 25px rgba(0,0,0,0.3)";
+
+        }
+
+        else {
+
+            navbar.style.background =
+                "rgba(7,8,10,0.90)";
+
+            navbar.style.boxShadow =
+                "none";
+
+        }
+
+    }
+);
+
+
+</script>
+
+
+</body>
+
+</html>
